@@ -1,6 +1,6 @@
 {
   "name": "usetrail",
-  "version": "1.29.1",
+  "version": "1.29.2",
   "mcpName": "dev.usetrail/trail",
   "description": "Trail's MCP server: gives your coding agent your team's tracker and the project's durable memory, scoped to the folder you have open.",
   "keywords": [
@@ -46,7 +46,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "zod": "^4.4.3"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
   }
 }
